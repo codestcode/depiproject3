@@ -55,7 +55,7 @@ It provides a single, transparent platform where users can search for medicines,
 * Add to Wishlist
 
 ---
-📤 Upload & Special Handling
+##📤 Upload & Special Handling
 
 Phamatish provides a unified workflow for handling prescription-based, unavailable, and special-transport medicines.
 
