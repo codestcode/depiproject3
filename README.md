@@ -59,14 +59,14 @@ It provides a single, transparent platform where users can search for medicines,
 
 Phamatish provides a unified workflow for handling prescription-based, unavailable, and special-transport medicines.
 
-Prescription Upload:
-Users can upload prescriptions and submit orders for pharmacist review before confirmation.
+- **Prescription Upload**  
+  Users can upload prescriptions and submit orders for pharmacist review before confirmation.
 
-Not Found Medicines:
-Out-of-stock products are clearly indicated, with alternative suggestions and restock updates when available.
+- **Not Found Medicines**  
+  Out-of-stock products are clearly indicated, with alternative suggestions and restock updates when available.
 
-Special Transportation:
-Medicines requiring controlled delivery (e.g. cold chain or fragile handling) are labeled and processed based on transport capability.
+- **Special Transportation**  
+  Medicines requiring controlled delivery (e.g. cold chain or fragile handling) are clearly labeled and processed based on transport capability.
 
 This approach improves transparency, reduces failed orders, and ensures safe medication delivery.
 
